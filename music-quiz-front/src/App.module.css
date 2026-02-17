@@ -1,0 +1,31 @@
+.nav {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.username {
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.button {
+  padding: 8px 12px;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.adminBtn {
+  background-color: #3b82f6;
+}
+
+.logoutBtn {
+  background-color: #ef4444;
+}

@@ -1,0 +1,120 @@
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.backButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #6b7280;
+  font-weight: 600;
+  padding: 0;
+}
+
+.backButton:hover {
+  color: #111827;
+}
+
+.scoreHighlight {
+  color: #4f46e5;
+  font-weight: bold;
+}
+.playerSection {
+  background: #f3f4f6;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.visualizer {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.audioControl {
+  width: 100%;
+}
+.optionsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.optionButton {
+  padding: 15px;
+  font-size: 1rem;
+  cursor: pointer;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.optionButton:hover:not(:disabled) {
+  background-color: #f9fafb;
+  border-color: #d1d5db;
+}
+
+.optionImage {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.correct {
+  background-color: #86efac !important;
+  border-color: #22c55e !important;
+  color: #064e3b;
+}
+
+.wrong {
+  background-color: #fca5a5 !important;
+  border-color: #ef4444 !important;
+  color: #7f1d1d;
+}
+.nextButton {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+}
+
+.nextButton:hover {
+  background-color: #4338ca;
+}
+
+.gameOverTitle {
+  font-size: 2rem;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.finalScoreText {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  color: #374151;
+}

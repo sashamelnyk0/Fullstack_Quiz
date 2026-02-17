@@ -1,0 +1,121 @@
+.card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.topSection {
+  height: 180px;
+  width: 100%;
+  position: relative;
+  background-color: #f3f4f6;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.leaderboard {
+  height: 100%;
+  overflow-y: auto;
+  padding: 10px;
+  background-color: white;
+  font-size: 0.9rem;
+}
+
+.leaderboard h4 {
+  text-align: center;
+  margin: 0 0 10px 0;
+  color: #111827;
+}
+
+.leaderboard ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.leaderboard li {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.scoreValue {
+  font-weight: bold;
+  color: #4f46e5;
+}
+
+.content {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.difficulty {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.easy {
+  color: #16a34a;
+}
+.medium {
+  color: #d97706;
+}
+.hard {
+  color: #dc2626;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.playBtn {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.trophyBtn {
+  background-color: #e0e7ff;
+  color: #4338ca;
+  font-size: 1.1rem;
+  padding: 6px 10px;
+}
